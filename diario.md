@@ -4,3 +4,4 @@
 - 2022-01-24: Ajustar o espaco do cartao.
 - 2022-01-26: Rever o titulo da pagina.
 - 2022-01-28: Confirmar a data por baixo do titulo.
+- 2022-02-03: Experimentar o programa com outro nome.

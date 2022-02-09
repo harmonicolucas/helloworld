@@ -8,3 +8,4 @@
 - 2022-02-04: Alinhar o texto ao centro da pagina.
 - 2022-02-04: Revisao do mesmo dia.
 - 2022-02-07: Escrever a classe que cumprimenta (07/02/2022).
+- 2022-02-09: Mostrar o cumprimento no terminal (09/02/2022).

@@ -10,3 +10,4 @@
 - 2022-02-07: Escrever a classe que cumprimenta (07/02/2022).
 - 2022-02-09: Mostrar o cumprimento no terminal (09/02/2022).
 - 2022-02-10: Comecar a pagina no browser (10/02/2022).
+- 2022-02-13: Ajustar o espaco do cartao (13/02/2022).

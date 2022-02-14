@@ -11,3 +11,4 @@
 - 2022-02-09: Mostrar o cumprimento no terminal (09/02/2022).
 - 2022-02-10: Comecar a pagina no browser (10/02/2022).
 - 2022-02-13: Ajustar o espaco do cartao (13/02/2022).
+- 2022-02-14: Rever o titulo da pagina (14/02/2022).

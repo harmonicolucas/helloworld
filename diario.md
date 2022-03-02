@@ -24,3 +24,4 @@
 - 2022-02-27: Confirmar a data por baixo do titulo (27/02/2022).
 - 2022-03-01: Experimentar o programa com outro nome (01/03/2022).
 - 2022-03-02: Alinhar o texto ao centro da pagina (02/03/2022).
+- 2022-03-02: Revisao do mesmo dia.

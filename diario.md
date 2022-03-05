@@ -25,3 +25,4 @@
 - 2022-03-01: Experimentar o programa com outro nome (01/03/2022).
 - 2022-03-02: Alinhar o texto ao centro da pagina (02/03/2022).
 - 2022-03-02: Revisao do mesmo dia.
+- 2022-03-05: Escrever a classe que cumprimenta (05/03/2022).

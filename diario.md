@@ -35,3 +35,4 @@
 - 2022-03-18: Alinhar o texto ao centro da pagina (18/03/2022).
 - 2022-03-18: Revisao do mesmo dia.
 - 2022-03-19: Escrever a classe que cumprimenta (19/03/2022).
+- 2022-03-21: Mostrar o cumprimento no terminal (21/03/2022).

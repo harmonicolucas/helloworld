@@ -39,3 +39,4 @@
 - 2022-03-22: Comecar a pagina no browser (22/03/2022).
 - 2022-03-24: Ajustar o espaco do cartao (24/03/2022).
 - 2022-03-29: Rever o titulo da pagina (29/03/2022).
+- 2022-03-31: Confirmar a data por baixo do titulo (31/03/2022).

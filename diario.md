@@ -41,3 +41,4 @@
 - 2022-03-29: Rever o titulo da pagina (29/03/2022).
 - 2022-03-31: Confirmar a data por baixo do titulo (31/03/2022).
 - 2022-04-03: Experimentar o programa com outro nome (03/04/2022).
+- 2022-04-04: Alinhar o texto ao centro da pagina (04/04/2022).

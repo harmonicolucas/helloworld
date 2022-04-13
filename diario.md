@@ -46,3 +46,4 @@
 - 2022-04-05: Escrever a classe que cumprimenta (05/04/2022).
 - 2022-04-06: Mostrar o cumprimento no terminal (06/04/2022).
 - 2022-04-08: Comecar a pagina no browser (08/04/2022).
+- 2022-04-13: Ajustar o espaco do cartao (13/04/2022).

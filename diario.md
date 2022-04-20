@@ -51,3 +51,4 @@
 - 2022-04-17: Confirmar a data por baixo do titulo (17/04/2022).
 - 2022-04-19: Experimentar o programa com outro nome (19/04/2022).
 - 2022-04-20: Alinhar o texto ao centro da pagina (20/04/2022).
+- 2022-04-20: Revisao do mesmo dia.

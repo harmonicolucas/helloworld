@@ -54,3 +54,4 @@
 - 2022-04-20: Revisao do mesmo dia.
 - 2022-04-21: Escrever a classe que cumprimenta (21/04/2022).
 - 2022-04-24: Mostrar o cumprimento no terminal (24/04/2022).
+- 2022-04-25: Comecar a pagina no browser (25/04/2022).

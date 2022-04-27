@@ -56,3 +56,4 @@
 - 2022-04-24: Mostrar o cumprimento no terminal (24/04/2022).
 - 2022-04-25: Comecar a pagina no browser (25/04/2022).
 - 2022-04-26: Ajustar o espaco do cartao (26/04/2022).
+- 2022-04-27: Rever o titulo da pagina (27/04/2022).

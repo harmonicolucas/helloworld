@@ -1,16 +1,20 @@
 # Hello World
 
-Primeiro programa. Uma classe Java e uma pagina no browser.
+Primeiro programa. O cumprimento vive numa classe Java testavel. A pagina em `web/` repete a ideia no browser.
 
-## Java
+## Correr
 
 ```
-javac HelloWorld.java
-java HelloWorld
+javac -encoding UTF-8 -d out $(find src/main/java src/test/java -name '*.java')
+java -cp out mz.harmonicolucas.ola.SaudacaoTeste
+java -cp out mz.harmonicolucas.ola.Aplicacao
 ```
 
-## Pagina
+Abrir `web/index.html`.
 
-Abrir `index.html`.
+## Documentacao
+
+- [Arquitectura](docs/arquitectura.md)
+- [Como correr](docs/como-correr.md)
 
 Janeiro a abril de 2022.
